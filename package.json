@@ -1,0 +1,11 @@
+{
+  "name": "rest-api-pagination-auditor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cursor and offset pagination consistency auditor for REST APIs.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Rayees Yousuf",
+  "license": "MIT"
+}
